@@ -1,0 +1,5 @@
+Hello everyone!
+
+Welcome to the CodeAlpha Python internship.
+This is a test file without any email addresses.
+Thank you!

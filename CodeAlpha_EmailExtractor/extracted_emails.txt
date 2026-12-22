@@ -1,0 +1,4 @@
+support@example.com
+jane.doe@gmail.com
+info@codealpha.tech
+student123@outlook.com

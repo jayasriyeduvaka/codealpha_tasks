@@ -1,0 +1,12 @@
+Hello Team,
+
+Please contact us using the following email addresses:
+
+support@example.com
+jane.doe@gmail.com
+info@codealpha.tech
+student123@outlook.com
+
+Thank you!
+
+This is a sample text file for the Email Address Extractor project.
